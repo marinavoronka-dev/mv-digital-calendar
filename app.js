@@ -149,7 +149,6 @@ document.querySelectorAll('.media').forEach(link => {
 });
 
 const brief = document.querySelector('#brief');
-const submit = brief.querySelector('button[type="submit"]');
 const status = document.querySelector('#brief-status');
 const requiredFields = [...brief.querySelectorAll('[required]')];
 
@@ -157,42 +156,34 @@ requiredFields.forEach(field => {
   field.addEventListener('input', () => field.setCustomValidity(''));
 });
 
-brief.addEventListener('submit', async event => {
+const briefFields = {
+  studio: 'Название студии',
+  direction: 'Направление занятий',
+  ages: 'Возраст детей',
+  date: 'Желаемая дата запуска',
+  reply: 'Контакт для ответа',
+  website: 'Сайт или страница студии',
+  preferences: 'Пожелания к оформлению и заданиям',
+  moderator: 'Кто сможет проверять открытки'
+};
+
+brief.addEventListener('submit', event => {
   event.preventDefault();
   for (const field of requiredFields) {
     if (!field.value.trim()) field.setCustomValidity('Заполните это поле.');
   }
   if (!brief.reportValidity()) return;
-  if (location.protocol === 'file:') {
-    status.textContent = 'В файловом превью отправка недоступна. Откройте страницу через сервер.';
-    return;
-  }
 
-  const data = Object.fromEntries(new FormData(brief));
-  const fields = brief.querySelector('fieldset');
-  fields.disabled = true;
-  submit.disabled = true;
-  status.textContent = 'Отправляем заявку…';
-  try {
-    const response = await fetch('./api/brief', {
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body:JSON.stringify(data)
-    });
-    const result = await response.json();
-    if (response.ok && result.ok) {
-      brief.reset();
-      status.textContent = 'Заявка отправлена на почту Марине. Она ответит по указанному контакту.';
-    } else {
-      status.textContent = result.error || 'Не удалось отправить заявку. Попробуйте ещё раз.';
-    }
-  } catch {
-    status.textContent = 'Не удалось подтвердить отправку. Попробуйте ещё раз позже.';
-  } finally {
-    fields.disabled = false;
-    submit.disabled = false;
+  const data = new FormData(brief);
+  const lines = ['Здравствуйте! Хотим обсудить новогодний календарь за 7 777 ₽.', ''];
+  for (const [field, label] of Object.entries(briefFields)) {
+    const value = data.get(field)?.trim();
+    if (value) lines.push(label + ': ' + (field === 'date' ? value.split('-').reverse().join('.') : value));
   }
+  const subject = encodeURIComponent('Заявка на новогодний календарь · MV DIGITAL');
+  const body = encodeURIComponent(lines.join('\r\n').replace(/(?<!\r)\n/g, '\r\n'));
+  status.textContent = 'Чтобы отправить заявку, нажмите «Отправить» в открывшемся письме.';
+  window.location.href = 'mailto:art@marina-vorontsova.ru?subject=' + subject + '&body=' + body;
 });
 
 brief.hidden = false;
-
