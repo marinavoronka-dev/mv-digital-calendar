@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Новогодний календарь для детской студии от MV DIGITAL. 12 окошек, семейные задания и почта пожеланий.">
+  <title>Новогодний календарь для вашей детской студии · MV DIGITAL</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<div class="site-header">
+  <header class="top wrap">
+    <a class="brand" href="#main"><span aria-hidden="true">✦</span> MV DIGITAL</a>
+    <nav aria-label="Разделы страницы">
+      <a href="#demo">Демо</a><a href="#package">Стоимость</a><a href="#case">Кейс</a><a href="#contact">Бриф</a>
+    </nav>
+    <a class="top-contact" href="https://vk.me/mv_digital">Обсудить проект <span aria-hidden="true">↗</span></a>
+  </header>
+</div>
+<main id="main"> 
+<div class="opening">
+    <section class="hero wrap" aria-labelledby="offer">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Праздник между занятиями</p>
+        <h1 id="offer">Новогодний календарь для вашей <em>детской студии</em></h1>
+        <p class="lead">Дети открывают окошки с заданиями, семьи дарят добрые пожелания, а у студии появляется праздничный проект со своим названием и логотипом.</p>
+        <p class="hero-price"><strong>7 777 ₽</strong><span>за запуск одного календаря<br>для одной студии</span></p>
+        <div class="actions"><a class="btn gold" href="#demo">Попробовать демо <span aria-hidden="true">↓</span></a><a class="btn outline" href="#package">Что входит в стоимость</a></div>
+      </div>
+      <figure class="hero-art">
+        <div class="stage">
+          <img class="curtain" src="./assets/curtain.webp" alt="">
+          <img class="theater" src="./assets/theater.webp" alt="Заснеженный сказочный театр с освещёнными окнами">
+        </div>
+        <figcaption><span aria-hidden="true">✦</span> Иллюстрация из календаря «ИНФАНТЫ»</figcaption>
+      </figure>
+    </section>
+</div>
+<section class="section tinted" id="purpose" aria-labelledby="purpose-title">
+  <div class="wrap">
+    <h2 id="purpose-title">Что получает студия за 7 777 ₽</h2>
+    <p class="intro">Готовый новогодний проект с названием и логотипом вашей студии. Календарь помогает продолжить занятия в игровой форме дома и даёт семьям повод вернуться к проекту, когда открывается следующее окошко.</p>
+    <div class="examples purpose-examples">
+      <article><div class="purpose-card-heading"><img src="./assets/masks.webp" alt="" width="44" height="44" loading="lazy"><h3>Родители видят, чем увлечён ребёнок</h3></div><p>Задания связаны с направлением студии. Дома родители могут вместе с ребёнком разыграть сценку, придумать танцевальное движение или нарисовать открытку.</p></article>
+      <article><div class="purpose-card-heading"><img src="./assets/heart.webp" alt="" width="44" height="44" loading="lazy"><h3>У семей появляется общий праздник</h3></div><p>Каждая семья может отправить пожелание. Одобренные открытки появляются на общей ёлке студии, и дети видят свой вклад в праздник.</p></article>
+      <article><div class="purpose-card-heading"><img src="./assets/star.webp" alt="" width="44" height="44" loading="lazy"><h3>Команда экономит время на подготовке</h3></div><p>Мы готовим оформление, задания и расписание, проверяем календарь на телефоне. Студия согласует материалы, приглашает семьи и назначает ответственного за пожелания.</p></article>
+      <article><div class="purpose-card-heading"><img src="./assets/envelope.webp" alt="" width="44" height="44" loading="lazy"><h3>Календарём легко поделиться</h3></div><p>Готовую ссылку и текст можно отправить в родительский чат, а QR-код разместить в студии. Название и логотип студии будут видны и тем, кому семьи перешлют приглашение.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section wrap" id="demo" aria-labelledby="demo-title">
+  <p class="eyebrow">Демонстрация</p>
+  <h2 id="demo-title">Окошко, открытка и ёлка</h2>
+  <p class="intro">Пройдите путь семьи и модератора за три шага. Демо доступно в любой день и использует вымышленные данные.</p>
+  <div class="demo-frame">
+    <ol class="steps" aria-label="Шаги демонстрации"><li aria-current="step"><b>1</b> Окошко</li><li><b>2</b> Пожелание</li><li><b>3</b> Модерация</li></ol>
+    <div class="demo-body">
+      <div class="demo-art" id="demo-art"><img id="scene" src="./assets/window.webp" alt=""><button class="tree-card" id="tree-card" type="button" hidden aria-label="Открыть открытку на ёлке"><img id="tree-ornament" alt=""></button></div>
+      <div class="demo-content" id="demo-content"></div>
+    </div>
+    <div class="demo-foot"><button type="button" class="text-btn" id="reset">↺ Начать заново</button></div>
+  </div>
+</section>
+<section class="section tinted" id="adapt">
+  <div class="wrap">
+    <h2>Как адаптируем под вашу студию</h2>
+    <p class="intro">Семьи смогут продолжить праздник дома с заданиями, связанными с любимыми занятиями детей.</p>
+    <fieldset class="directions"><legend class="sr">Направление студии</legend>
+      <label><input type="radio" name="direction" value="theater" checked><span>Театральная</span></label>
+      <label><input type="radio" name="direction" value="dance"><span>Танцевальная</span></label>
+      <label><input type="radio" name="direction" value="art"><span>Художественная</span></label>
+      <label><input type="radio" name="direction" value="other"><span>Другая</span></label>
+    </fieldset>
+    <div class="examples" id="examples" aria-live="polite"></div>
+    <a class="media adapt-comic" id="adapt-comic" hidden>
+      <img width="1122" height="1402" loading="lazy" alt="">
+      <span>Увеличить комикс <b aria-hidden="true">↗</b></span>
+    </a>
+  </div>
+</section>
+<section class="section wrap package" id="package">
+  <div class="package-heading"><p class="eyebrow">Один календарь для одной студии</p><h2>Что входит<br>в <em>7 777 ₽</em></h2></div>
+  <div>
+    <ol class="included">
+      <li><div><h3>Оформление под студию</h3><p>Название, оригинальный логотип, цвета и приветствие на основе готового новогоднего дизайна.</p></div></li>
+      <li><div><h3>Сценарий из 12 окошек</h3><p>Задания, загадки и семейные игры с учётом возраста детей и направления занятий.</p></div></li>
+      <li><div><h3>Настройка и запуск</h3><p>Расписание открытия окошек по согласованным датам, подготовка приложения и проверка отображения на телефоне.</p></div></li>
+      <li><div><h3>Почта чудес и общая ёлка</h3><p>Семьи отправляют пожелания, представитель студии проверяет их в панели модератора. Одобренные открытки становятся видны посетителям.</p></div></li>
+      <li><div><h3>Материалы для приглашения</h3><p>Готовая ссылка на календарь, QR-код и короткий текст для родительских чатов.</p></div></li>
+    </ol>
+    <p class="note">Дату запуска, срок работы календаря, объём правок и ответственного за модерацию согласуем заранее.</p>
+  </div>
+</section>
+<section class="section tinted">
+  <div class="wrap">
+    <h2>Как проходит запуск</h2>
+    <ol class="timeline">
+      <li><h3>Знакомимся со студией</h3><p>Вы присылаете название, логотип, направление, возраст детей и желаемую дату.</p></li>
+      <li><h3>Подбираем оформление</h3><p>mv_digital предлагает оформление и примеры заданий.</p></li>
+      <li><h3>Смотрим календарь</h3><p>Вы открываете предварительную версию и обсуждаете её с mv_digital.</p></li>
+      <li><h3>Приглашаем семьи</h3><p>После согласования вы получаете ссылку, QR-код и текст приглашения.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="section case" id="case">
+  <div class="wrap">
+    <div class="case-top">
+      <a class="media phone" href="./assets/mobile.png"><img src="./assets/mobile.png" alt="Мобильный экран календаря «ИНФАНТЫ» с таймером" loading="lazy"><span>Мобильный экран <b aria-hidden="true">↗</b></span></a>
+      <div class="case-copy">
+        <p class="eyebrow">Рабочий кейс</p>
+        <img class="case-logo" src="./assets/logo.webp" alt="Логотип «ИНФАНТЫ»" loading="lazy">
+        <h2>«ИНФАНТА — 12 маленьких чудес»</h2>
+        <p class="intro">В календаре театральной студии дети открывают окошки с заданиями, а таймер показывает, сколько осталось ждать открытия. Семьи отправляют пожелания через почту чудес. После проверки открытки появляются на общей ёлке.</p>
+        <a class="btn primary" href="https://infanta-winter-2027.tatnet.app/">Открыть рабочий календарь “ИНФАНТЫ” <span aria-hidden="true">↗</span></a>
+        <p class="byline">Автор проекта — Марина Воронцова · MV DIGITAL</p>
+      </div>
+    </div>
+    <h3 class="gallery-title">Материалы для анонса</h3>
+    <div class="gallery">
+      <a class="media" href="./assets/poster.png"><img src="./assets/poster.png" alt="Главная афиша календаря «ИНФАНТЫ»" loading="lazy"><span>Главная афиша <b aria-hidden="true">↗</b></span></a>
+      <a class="media" href="./assets/invite.png"><img src="./assets/invite.png" alt="Новогоднее приглашение для родительских чатов" loading="lazy"><span>Приглашение для чатов <b aria-hidden="true">↗</b></span></a>
+      <a class="media" href="./assets/carousel.jpg"><img src="./assets/carousel.jpg" alt="Превью карусели из девяти карточек ВКонтакте" loading="lazy"><span>Карусель ВКонтакте <b aria-hidden="true">↗</b></span></a>
+    </div>
+  </div>
+</section>
+<section class="section wrap faq">
+  <h2>Частые вопросы</h2>
+  <div>
+    <details><summary>Можно ли использовать наш логотип и наши задания?</summary><p>Да. Пришлите логотип и задания, которые хотите включить. Марина учтёт их при оформлении календаря и подготовке сценария.</p></details>
+    <details><summary>Как родители откроют календарь?</summary><p>По ссылке из родительского чата или через QR-код. Календарь откроется в браузере телефона.</p></details>
+    <details><summary>Кто одобряет пожелания?</summary><p>Представитель студии проверяет пожелания в панели модератора. Ответственного согласуем перед запуском.</p></details>
+    <details><summary>Когда можно запустить проект?</summary><p>Пришлите желаемую дату. Согласуем её и расписание открытия окошек до запуска.</p></details>
+    <details><summary>Какие материалы нужны от студии?</summary><p>Название, файл логотипа, направление занятий, возраст детей и желаемая дата запуска. Можно приложить свои задания и пожелания по оформлению.</p></details>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Марина Воронцова · MV DIGITAL</p>
+    <h2>Бриф на новогодний календарь</h2>
+    <form class="brief" id="brief" hidden>
+      <p class="brief-note">Поля со звёздочкой обязательны.</p>
+      <fieldset class="brief-grid">
+        <label>Название студии *<input name="studio" required maxlength="120" placeholder="Например, «Северное сияние»"></label>
+        <label>Направление занятий *<input name="direction" required maxlength="120" list="brief-directions" placeholder="Выберите или укажите своё"></label>
+        <datalist id="brief-directions"><option value="Театральная студия"><option value="Танцевальная студия"><option value="Художественная студия"></datalist>
+        <label>Возраст детей *<input name="ages" required maxlength="80" placeholder="Например, 5–7 и 8–10 лет"></label>
+        <label>Желаемая дата запуска<input type="date" name="date"></label>
+        <label class="brief-wide">Контакт для ответа *<input name="reply" required maxlength="160" placeholder="Например, @имя в Telegram или email"></label>
+        <label class="brief-wide">Ссылка на сайт или страницу студии<input type="url" name="website" maxlength="250" placeholder="https://"></label>
+        <label class="brief-wide">Пожелания к оформлению и заданиям<textarea name="preferences" rows="3" maxlength="800" placeholder="Цвета студии, любимые темы или задания, которые хочется включить"></textarea></label>
+        <label class="brief-wide">Кто сможет проверять открытки?<input name="moderator" maxlength="120" placeholder="Например, администратор студии. Можно обсудить позже"></label>
+      </fieldset>
+      <div class="actions">
+        <button class="btn primary" type="submit">Отправить заявку</button>
+        <a class="btn outline" href="https://t.me/DesignVorontsova" target="_blank" rel="noopener">Написать в Telegram <span aria-hidden="true">↗</span></a>
+      </div>
+      <p id="brief-status" role="status"></p>
+    </form>
+    <noscript><p>Чтобы заполнить бриф здесь, включите JavaScript. Можно также <a href="https://vk.me/mv_digital">написать Марине напрямую</a>.</p></noscript>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#main"><span aria-hidden="true">✦</span> MV DIGITAL</a><a href="#main">Наверх ↑</a></div></footer>
+<dialog id="lightbox" aria-label="Просмотр материала">
+  <div class="lightbox-bar"><a id="original" href="" target="_blank" rel="noopener">Оригинал ↗</a><form method="dialog"><button class="btn outline" autofocus>Закрыть ×</button></form></div>
+  <img id="full-image" alt="">
+</dialog>
+</body>
+</html>
+
+
+
